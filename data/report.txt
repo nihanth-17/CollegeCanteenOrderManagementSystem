@@ -1,0 +1,7 @@
+=== CANTEEN REPORT ===
+Total Orders: 3
+PENDING: 2
+READY: 0
+COLLECTED: 1
+Collected Order Value: Rs 300
+Distinct Customers Who Ordered: 2

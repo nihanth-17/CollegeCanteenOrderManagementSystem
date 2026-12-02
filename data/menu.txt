@@ -1,0 +1,2 @@
+1|chicken pizza|Snacks|150
+2|chicken burger|Snacks|100
